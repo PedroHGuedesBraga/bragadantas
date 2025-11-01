@@ -1,0 +1,29 @@
+.cidade-card {
+  background: rgba(33, 50, 99, 0.8);
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 16px;
+  max-width: 500px;
+  color: white;
+}
+
+.cidade-card h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #25d366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background-color: #1ebe57;
+}

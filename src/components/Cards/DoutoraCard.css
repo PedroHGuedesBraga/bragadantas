@@ -1,0 +1,51 @@
+.doutora-card {
+  background: rgba(33, 50, 99, 0.85);
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 500px;
+  text-align: center;
+  margin-bottom: 24px;
+  color: white;
+  
+  /* ⭐️ ESTILO ESSENCIAL PARA CENTRALIZAR NO PC ⭐️ */
+  margin-left: auto;
+  margin-right: auto;
+  /* (Você pode usar a forma abreviada: margin: 0 auto 24px auto;) */
+}
+
+/* O restante do CSS fica igual... */
+
+.doutora-card h2 {
+  margin-top: 0;
+  font-size: 1.75rem;
+}
+
+.doutora-card p {
+  margin: 12px 0;
+  color: #ddd;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #25d366;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.btn-insta {
+  display: inline-block;
+  background-color: #e91c4fff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #1ebe57;
+}

@@ -1,0 +1,95 @@
+limpei o layout e o app mas ainda ta bugado os cards /* Root container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Logo principal */
+.logo {
+  height: 6em;          /* altura da logo */
+  padding: 1.5em;
+  will-change: filter, transform;
+  transition: filter 300ms, transform 300ms;
+  cursor: pointer;
+}
+
+/* Efeito hover da logo */
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+  transform: scale(1.05);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Animação de rotação da logo */
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+/* --- ESTILIZAÇÃO PARA CENTRALIZAR OS CARDS --- */
+
+.cards-container {
+  /* 1. Garante que o container use toda a largura disponível do seu pai (#root) */
+  width: 100%; 
+  
+  /* 2. Habilita o Flexbox para organizar os cards */
+  display: flex;
+  
+  /* 3. Permite que os cards quebrem para a próxima linha em telas menores */
+  flex-wrap: wrap; 
+  
+  /* 4. ⭐️ ESSENCIAL PARA CENTRALIZAR OS CARDS NO PC ⭐️ 
+     (Quando eles não preenchem a linha inteira) */
+  justify-content: center; 
+  
+  /* 5. Adiciona espaçamento entre os cards, tanto na horizontal quanto na vertical */
+  gap: 20px; /* Ajuste este valor conforme a necessidade de espaçamento */
+  
+  /* Opcional: Se precisar de padding interno */
+  /* padding: 10px; */
+}
+
+/* Opcional: Estilo básico para os cards individuais (se precisar que eles tenham largura definida) */
+.CidadeCard { 
+  max-width: 300px; /* Limita a largura máxima do card individual */
+  flex: 1 1 300px;  /* Permite que o card cresça (1), encolha (1) e tenha uma base de 300px */
+  /* ... outros estilos como border, box-shadow, etc. */
+}
+
+
+
+
+
+
+
+/* Mobile-first ajustes */
+@media (min-width: 640px) {
+  
+  .logo {
+    height: 7em;
+    padding: 2em;
+  }
+}
+
+@media (min-width: 1024px) {
+
+
+  .logo {
+    height: 8em;
+    padding: 2.5em;
+  }
+}/* Fundo radial azul → preto */
