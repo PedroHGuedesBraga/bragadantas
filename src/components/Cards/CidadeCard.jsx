@@ -1,6 +1,7 @@
 import './CidadeCard.css';
 
-export default function CidadeCard({ cidade, telefone }) {
+const telefone = "558398887271"
+export default function CidadeCard({ cidade }) {
   const linkWpp = `https://wa.me/${telefone}?text=${encodeURIComponent(`Olá, gostaria de atendimento em ${cidade}.`)}`;
 
   return (

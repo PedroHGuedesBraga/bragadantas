@@ -11,15 +11,21 @@ export default function App() {
 
 const cidades = [
 
-{ cidade: 'João Pessoa', telefone: '83998887271' },
+{ cidade: 'João Pessoa' },
 
-{ cidade: 'Campina Grande', telefone: '83998887271' },
+{ cidade: 'Campina Grande' },
 
-{ cidade: 'Sousa', telefone: '83998887271' },
+{ cidade: 'Sousa' },
 
-{ cidade: 'Patos', telefone: '83998887271' },
+{ cidade: 'Patos' },
 
-{ cidade: 'Natal', telefone: '83998887271' },
+{ cidade: 'Rio Grande do Norte' },
+
+{cidade: 'Ceára'},
+
+{cidade: 'Pernambuco'},
+
+{cidade: 'Demais estados.'}
 
 ];
 
